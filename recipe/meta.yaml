@@ -3,7 +3,7 @@
 
 package:
   name: r-dggridr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0a648e32353d599e36616cb952ca4da925bf48316c3ac85ca451f470bc3157da
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
